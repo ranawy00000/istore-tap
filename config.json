@@ -54,7 +54,7 @@
           "icon": "maps",
           "label": "موقع الفرع على الخريطة",
           "hint": "الاتجاهات على خرائط جوجل",
-          "url": "https://maps.app.goo.gl/MNS7SJKKRGGZHXsNA"
+          "url": "https://www.google.com/maps/place/?q=place_id:ChIJ5dRvSePj-RQRa4-50OX_428"
         },
         {
           "icon": "google",
