@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Istore Vape — كل روابطنا</title>
-<meta name="description" content="كل روابط Istore Vape في مكان واحد: تقييم جوجل، واتساب، إنستاباي، فيسبوك، إنستغرام، تيك توك، والموقع.">
+<meta name="description" content="كل روابط Istore Vape في مكان واحد: واتساب، ماسنجر، إنستغرام، فيسبوك، فرعا دمياط على الخريطة، تقييم جوجل، والمتجر.">
 <meta name="theme-color" content="#0b0b12">
 <meta name="color-scheme" content="dark">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Istore Vape — كل روابطنا">
-<meta property="og:description" content="تقييم، تواصل، دفع، وتوصيل — كل شيء من مكان واحد.">
+<meta property="og:description" content="تواصل، فروع، تقييم، ومتجر — كل شيء من مكان واحد.">
 <link rel="icon" href="logo.jpg">
 <style>
 *,*::before,*::after{box-sizing:border-box}
@@ -26,146 +26,119 @@ body{
   -webkit-font-smoothing:antialiased;
 }
 .wrap{width:100%;max-width:460px;display:flex;flex-direction:column;margin:auto 0}
-.shop{display:flex;flex-direction:column;align-items:center;text-align:center;padding:8px 0 20px}
+.shop{display:flex;flex-direction:column;align-items:center;text-align:center;padding:6px 0 18px}
 .logo{
-  width:88px;height:88px;border-radius:26px;object-fit:cover;display:block;
+  width:84px;height:84px;border-radius:24px;object-fit:cover;display:block;
   background:#1a1930;border:1px solid rgba(255,255,255,.10);
   box-shadow:0 12px 30px -10px rgba(139,92,246,.55),0 0 0 6px rgba(139,92,246,.08);
 }
-.name{margin:14px 0 0;font-size:23px;font-weight:800;letter-spacing:.2px;line-height:1.3}
-.tag{margin:6px 0 0;font-size:13.5px;color:#a5a3c2;line-height:1.5}
-.links{display:flex;flex-direction:column;gap:11px;margin:0 0 18px;padding:0;list-style:none}
+.name{margin:13px 0 0;font-size:22px;font-weight:800;letter-spacing:.2px;line-height:1.3}
+.tag{margin:6px 0 0;font-size:13px;color:#a5a3c2;line-height:1.5}
+.grp{margin:0 0 16px}
+.grp__t{
+  display:flex;align-items:center;gap:9px;margin:0 0 9px;padding:0 3px;
+  font-size:12px;font-weight:700;color:#9d9ac0;letter-spacing:.2px;
+}
+.grp__t::after{content:"";flex:1;height:1px;background:linear-gradient(to left,#2f2d49,rgba(47,45,73,0))}
+.links{display:flex;flex-direction:column;gap:10px;margin:0;padding:0;list-style:none}
 .b{
-  display:flex;align-items:center;gap:13px;padding:12px 14px;border-radius:18px;
+  display:flex;align-items:center;gap:13px;padding:11px 14px;border-radius:17px;
   background:#1a1930;border:1px solid #2a2842;text-decoration:none;color:inherit;
-  -webkit-tap-highlight-color:transparent;transition:transform .12s ease,background .15s ease,border-color .15s ease;
+  -webkit-tap-highlight-color:transparent;transition:transform .12s ease,background .15s ease;
 }
 .b:active{transform:scale(.985);background:#232140}
 .b:focus-visible{outline:2px solid #8b5cf6;outline-offset:3px}
-.b__ico{
-  flex:0 0 auto;width:44px;height:44px;border-radius:14px;display:grid;place-items:center;
-  background:var(--tint,rgba(139,92,246,.14));
-}
-.b__ico svg{width:23px;height:23px;display:block}
+.b__ico{flex:0 0 auto;width:42px;height:42px;border-radius:13px;display:grid;place-items:center;background:var(--tint,rgba(139,92,246,.14))}
+.b__ico svg{width:22px;height:22px;display:block}
 .b__t{display:flex;flex-direction:column;gap:2px;min-width:0;flex:1}
-.b__t b{font-size:15.5px;font-weight:700;line-height:1.35}
-.b__t small{font-size:12.5px;color:#a5a3c2;line-height:1.4}
-.b__a{flex:0 0 auto;width:18px;height:18px;opacity:.45}
-.note{margin:26px 0 0;text-align:center;font-size:12px;color:#6f6d8f;line-height:1.6}
+.b__t b{font-size:15px;font-weight:700;line-height:1.35}
+.b__t small{font-size:12px;color:#a5a3c2;line-height:1.4}
+.b__a{flex:0 0 auto;width:17px;height:17px;opacity:.42}
+.note{margin:22px 0 0;text-align:center;font-size:11.5px;color:#6f6d8f;line-height:1.6}
 .note b{display:block;color:#8d8ab0;font-weight:600;margin-bottom:3px}
-.stock{margin:18px 0 4px}
-.stock__h{font-size:15px;color:#cfcbe6;margin:0 0 8px;font-weight:700;text-align:center}
-.stock__grid{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.it{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.09);border-radius:13px;padding:9px 10px;display:flex;flex-direction:column;gap:3px;min-width:0}
-.it__n{font-size:13px;font-weight:700;color:#f1efff;line-height:1.35;overflow:hidden;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical}
-.it__p{font-size:12px;color:#a9a4c9}
-.it.off{opacity:.45}
-.it.off .it__p{text-decoration:line-through}
-.it__o{align-self:flex-start;font-size:11px;font-weight:700;color:#ffd7d7;background:rgba(255,80,80,.18);border-radius:999px;padding:1px 8px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
-@media (max-height:700px){.shop{padding-bottom:14px}.logo{width:72px;height:72px;border-radius:22px}.name{font-size:20px}}
+@media (max-height:720px){.logo{width:70px;height:70px;border-radius:20px}.name{font-size:20px}.shop{padding-bottom:14px}}
 </style>
 </head>
 <body>
 <main class="wrap">
   <header class="shop">
-    <img class="logo" src="logo.jpg" alt="شعار Istore Vape" width="88" height="88" fetchpriority="high">
+    <img class="logo" src="logo.jpg" alt="شعار Istore Vape" width="84" height="84" fetchpriority="high">
     <h1 class="name" id="shopName">Istore Vape</h1>
-    <p class="tag" id="shopTag">متجر إلكتروني · الدفع عند الاستلام</p>
+    <p class="tag" id="shopTag">متجر فيب · فرعان في دمياط</p>
   </header>
 
-  <nav aria-label="روابط المتجر">
-    <ul class="links" id="links">
-      <li><a class="b" href="https://wa.me/201039139099">
-        <span class="b__ico" style="--tint:rgba(37,211,102,.15)"><svg viewBox="0 0 24 24" fill="#25D366" aria-hidden="true"><path d="M17.6 6.32A7.85 7.85 0 0 0 12.05 4a7.94 7.94 0 0 0-6.9 11.9L4 20l4.2-1.1a7.93 7.93 0 0 0 3.84.98h.01a7.94 7.94 0 0 0 5.55-13.56zM12.05 18.5a6.6 6.6 0 0 1-3.36-.92l-.24-.14-2.5.65.67-2.43-.16-.25a6.6 6.6 0 1 1 12.24-3.5 6.6 6.6 0 0 1-6.65 6.59zm3.62-4.94c-.2-.1-1.17-.58-1.35-.64s-.31-.1-.44.1-.51.64-.62.77-.23.15-.42.05a5.4 5.4 0 0 1-1.6-.99 6 6 0 0 1-1.1-1.37c-.12-.2 0-.31.08-.41s.2-.23.3-.35a1.3 1.3 0 0 0 .2-.33.36.36 0 0 0 0-.35c0-.1-.44-1.07-.6-1.46s-.32-.33-.44-.34h-.38a.73.73 0 0 0-.53.25 2.22 2.22 0 0 0-.69 1.65 3.85 3.85 0 0 0 .81 2.04 8.83 8.83 0 0 0 3.38 2.98c.47.2.84.32 1.13.41a2.72 2.72 0 0 0 1.25.08 2.04 2.04 0 0 0 1.34-.94 1.66 1.66 0 0 0 .11-.94c-.05-.09-.18-.14-.38-.24z"/></svg></span>
-        <span class="b__t"><b>تواصل على واتساب</b><small>اطلب أو استفسر عن المتوفر</small></span>
-        <svg class="b__a" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>
-      </a></li>
-    </ul>
-  </nav>
-
-  <section class="stock" id="stock" hidden aria-label="المتوفر في المحل">
-    <h2 class="stock__h">المتوفر في المحل</h2>
-    <div class="stock__grid" id="stockGrid"></div>
-  </section>
+  <nav aria-label="روابط المتجر"><div id="sections"></div></nav>
 
   <p class="note" id="note"><b>هذه الصفحة تُحدَّث من المتجر</b>الروابط تتغير هنا، والستاند يبقى كما هو.</p>
 </main>
 
 <script>
 (function(){
-  var ICONS = {
+  var CHEV='<svg class="b__a" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>';
+  var ICONS={
     google:{tint:"rgba(234,67,53,.13)",svg:'<svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#EA4335" d="M24 9.5c3.54 0 6.71 1.22 9.21 3.6l6.85-6.85C35.9 2.38 30.47 0 24 0 14.62 0 6.51 5.38 2.56 13.22l7.98 6.19C12.43 13.72 17.74 9.5 24 9.5z"/><path fill="#4285F4" d="M46.98 24.55c0-1.57-.15-3.09-.38-4.55H24v9.02h12.94c-.58 2.96-2.26 5.48-4.78 7.18l7.73 6c4.51-4.18 7.09-10.36 7.09-17.65z"/><path fill="#FBBC05" d="M10.53 28.59c-.48-1.45-.76-2.99-.76-4.59s.27-3.14.76-4.59l-7.98-6.19C.92 16.46 0 20.12 0 24s.92 7.54 2.56 10.78l7.97-6.19z"/><path fill="#34A853" d="M24 48c6.48 0 11.93-2.13 15.89-5.81l-7.73-6c-2.15 1.45-4.92 2.3-8.16 2.3-6.26 0-11.57-4.22-13.47-9.91l-7.98 6.19C6.51 42.62 14.62 48 24 48z"/></svg>'},
     whatsapp:{tint:"rgba(37,211,102,.15)",svg:'<svg viewBox="0 0 24 24" fill="#25D366" aria-hidden="true"><path d="M17.6 6.32A7.85 7.85 0 0 0 12.05 4a7.94 7.94 0 0 0-6.9 11.9L4 20l4.2-1.1a7.93 7.93 0 0 0 3.84.98h.01a7.94 7.94 0 0 0 5.55-13.56zM12.05 18.5a6.6 6.6 0 0 1-3.36-.92l-.24-.14-2.5.65.67-2.43-.16-.25a6.6 6.6 0 1 1 12.24-3.5 6.6 6.6 0 0 1-6.65 6.59zm3.62-4.94c-.2-.1-1.17-.58-1.35-.64s-.31-.1-.44.1-.51.64-.62.77-.23.15-.42.05a5.4 5.4 0 0 1-1.6-.99 6 6 0 0 1-1.1-1.37c-.12-.2 0-.31.08-.41s.2-.23.3-.35a1.3 1.3 0 0 0 .2-.33.36.36 0 0 0 0-.35c0-.1-.44-1.07-.6-1.46s-.32-.33-.44-.34h-.38a.73.73 0 0 0-.53.25 2.22 2.22 0 0 0-.69 1.65 3.85 3.85 0 0 0 .81 2.04 8.83 8.83 0 0 0 3.38 2.98c.47.2.84.32 1.13.41a2.72 2.72 0 0 0 1.25.08 2.04 2.04 0 0 0 1.34-.94 1.66 1.66 0 0 0 .11-.94c-.05-.09-.18-.14-.38-.24z"/></svg>'},
+    messenger:{tint:"rgba(0,132,255,.16)",svg:'<svg viewBox="0 0 24 24" fill="#0084FF" aria-hidden="true"><path d="M12 2C6.36 2 2 6.13 2 11.7c0 2.91 1.19 5.44 3.14 7.17.16.14.26.35.27.57l.05 1.78c.02.57.6.94 1.12.71l1.99-.88c.17-.07.36-.09.53-.04 1.06.29 2.19.45 3.35.45 5.64 0 10-4.13 10-9.7S17.64 2 12 2zm5.8 7.36l-2.94 4.66c-.47.75-1.47.94-2.18.42l-2.34-1.75a.6.6 0 0 0-.72 0l-3.16 2.4c-.42.32-.97-.18-.69-.63l2.94-4.66c.47-.75 1.47-.94 2.18-.42l2.34 1.75a.6.6 0 0 0 .72 0l3.16-2.4c.42-.32.97.18.69.63z"/></svg>'},
     instapay:{tint:"rgba(124,58,237,.18)",svg:'<svg viewBox="0 0 24 24" fill="none" stroke="#a78bfa" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2.5" y="5.5" width="19" height="13" rx="3"/><path d="M2.5 10h19"/><path d="M6.5 14.5h3"/></svg>'},
     facebook:{tint:"rgba(24,119,242,.16)",svg:'<svg viewBox="0 0 24 24" fill="#1877F2" aria-hidden="true"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06C2 17.08 5.66 21.25 10.44 22v-7.03H7.9v-2.91h2.54v-2.2c0-2.52 1.49-3.91 3.77-3.91 1.1 0 2.24.2 2.24.2v2.47h-1.26c-1.24 0-1.63.78-1.63 1.57v1.87h2.78l-.44 2.91h-2.34V22C18.34 21.25 22 17.08 22 12.06z"/></svg>'},
+    group:{tint:"rgba(24,119,242,.13)",svg:'<svg viewBox="0 0 24 24" fill="none" stroke="#7cb0ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.2"/><path d="M2.8 20c0-3.2 2.8-5.2 6.2-5.2s6.2 2 6.2 5.2"/><path d="M16.2 5.4a3.1 3.1 0 0 1 0 5.6"/><path d="M17.6 14.9c2.2.5 3.6 2.2 3.6 5.1"/></svg>'},
     instagram:{tint:"rgba(214,41,118,.16)",svg:'<svg viewBox="0 0 24 24" aria-hidden="true"><defs><linearGradient id="ig" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#FEDA75"/><stop offset=".35" stop-color="#FA7E1E"/><stop offset=".62" stop-color="#D62976"/><stop offset=".85" stop-color="#962FBF"/><stop offset="1" stop-color="#4F5BD5"/></linearGradient></defs><g fill="none" stroke="url(#ig)" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5.4"/><circle cx="12" cy="12" r="4.1"/></g><circle cx="17.2" cy="6.8" r="1.25" fill="#D62976"/></svg>'},
     tiktok:{tint:"rgba(255,255,255,.10)",svg:'<svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M12.53.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg>'},
     maps:{tint:"rgba(234,67,53,.13)",svg:'<svg viewBox="0 0 24 24" fill="none" stroke="#f87171" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11z"/><circle cx="12" cy="10" r="2.6"/></svg>'},
     store:{tint:"rgba(139,92,246,.16)",svg:'<svg viewBox="0 0 24 24" fill="none" stroke="#c4b5fd" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 8h12l1.2 11.2a1.6 1.6 0 0 1-1.6 1.8H6.4a1.6 1.6 0 0 1-1.6-1.8z"/><path d="M9 8V6.4a3 3 0 0 1 6 0V8"/></svg>'},
     link:{tint:"rgba(139,92,246,.16)",svg:'<svg viewBox="0 0 24 24" fill="none" stroke="#c4b5fd" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 13.5a4 4 0 0 0 5.7 0l2.3-2.3a4 4 0 0 0-5.7-5.7L11 6.8"/><path d="M14 10.5a4 4 0 0 0-5.7 0L6 12.8a4 4 0 0 0 5.7 5.7l1.3-1.3"/></svg>'}
   };
-  var FALLBACK = {
-    shop:{name:"Istore Vape",tagline:"متجر إلكتروني · الدفع عند الاستلام"},
+  var FALLBACK={
+    shop:{name:"Istore Vape",tagline:"متجر فيب · فرعان في دمياط"},
     note:["هذه الصفحة تُحدَّث من المتجر","الروابط تتغير هنا، والستاند يبقى كما هو."],
     links:[
-      {icon:"whatsapp",label:"تواصل على واتساب",hint:"اطلب أو استفسر عن المتوفر",url:"https://wa.me/201039139099"},
+      {icon:"whatsapp",label:"واتساب المحل",hint:"اطلب أو استفسر عن المتوفر",url:"https://wa.me/201008805654"},
       {icon:"store",label:"المتجر الإلكتروني",hint:"اطلب من الموقع، والدفع عند الاستلام",url:"https://ranawy00000.github.io/istore-vape/"}
     ]
   };
-  var CHEV = '<svg class="b__a" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>';
   function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
-  function okUrl(u){return typeof u==="string" && /^(https?:\/\/|tel:|mailto:)/i.test(u.trim());}
+  function okUrl(u){return typeof u==="string"&&/^(https?:\/\/|tel:|mailto:)/i.test(u.trim());}
+  function item(l){
+    if(!l||!okUrl(l.url)) return null;
+    var ic=ICONS[l.icon]||ICONS.link, url=l.url.trim();
+    var li=document.createElement("li");
+    li.innerHTML='<a class="b" href="'+esc(url)+'"'+(/^https?:/i.test(url)?' target="_blank" rel="noopener"':'')+'>'
+      +'<span class="b__ico" style="--tint:'+(l.tint||ic.tint)+'">'+ic.svg+'</span>'
+      +'<span class="b__t"><b>'+esc(l.label)+'</b>'+(l.hint?'<small>'+esc(l.hint)+'</small>':'')+'</span>'
+      +CHEV+'</a>';
+    return li;
+  }
+  function block(title, links){
+    var ul=document.createElement("ul"); ul.className="links";
+    var n=0;
+    (links||[]).forEach(function(l){var li=item(l); if(li){ul.appendChild(li); n++;}});
+    if(!n) return null;
+    if(!title) return ul;
+    var box=document.createElement("section"); box.className="grp";
+    var h=document.createElement("h2"); h.className="grp__t"; h.textContent=title;
+    box.appendChild(h); box.appendChild(ul);
+    return box;
+  }
   function render(cfg){
     var shop=cfg.shop||{};
     if(shop.name) document.getElementById("shopName").textContent=shop.name;
     if(shop.tagline) document.getElementById("shopTag").textContent=shop.tagline;
-    if(shop.logo){var im=document.querySelector(".logo");im.src=shop.logo;im.alt="شعار "+esc(shop.name||"");}
+    if(shop.logo){var im=document.querySelector(".logo"); im.src=shop.logo; im.alt="شعار "+(shop.name||"");}
     if(Array.isArray(cfg.note)&&cfg.note.length){
       var n=document.getElementById("note");
       n.innerHTML="<b>"+esc(cfg.note[0])+"</b>"+esc(cfg.note[1]||"");
     }
-    var list=document.getElementById("links"), frag=document.createDocumentFragment();
-    (cfg.links||[]).forEach(function(l){
-      if(!l||!okUrl(l.url)) return;
-      var ic=ICONS[l.icon]||ICONS.link, url=l.url.trim();
-      var li=document.createElement("li");
-      li.innerHTML='<a class="b" href="'+esc(url)+'"'+(/^https?:/i.test(url)?' target="_blank" rel="noopener"':'')+'>'
-        +'<span class="b__ico" style="--tint:'+(l.tint||ic.tint)+'">'+ic.svg+'</span>'
-        +'<span class="b__t"><b>'+esc(l.label)+'</b>'+(l.hint?'<small>'+esc(l.hint)+'</small>':'')+'</span>'
-        +CHEV+'</a>';
-      frag.appendChild(li);
-    });
-    list.innerHTML="";
-    list.appendChild(frag);
-  }
-  var API="https://istore-panel.ranawy.workers.dev";
-  function loadStock(){
-    fetch(API+"/api/catalog",{cache:"no-store"})
-      .then(function(r){if(!r.ok) throw 0; return r.json();})
-      .then(function(d){
-        var items=(d.products||[]).filter(function(p){return p.active!==false;});
-        if(!items.length) return;
-        items.sort(function(a,b){
-          if(a.available!==b.available) return a.available?-1:1;
-          return (a.sort||0)-(b.sort||0);
-        });
-        var g=document.getElementById("stockGrid");
-        g.innerHTML=items.map(function(p){
-          var price=p.price_final!=null?p.price_final:p.price_market;
-          var ptxt=price!=null?(Number(price).toLocaleString("en-US")+" ج.م"):"اسأل على السعر";
-          return '<div class="it'+(p.available?"":" off")+'">'
-            +'<span class="it__n">'+esc(p.name)+'</span>'
-            +'<span class="it__p">'+esc(ptxt)+'</span>'
-            +(p.available?"":'<span class="it__o">خلص</span>')
-            +'</div>';
-        }).join("");
-        document.getElementById("stock").hidden=false;
-      })
-      .catch(function(){});
+    var host=document.getElementById("sections"); host.innerHTML="";
+    var frag=document.createDocumentFragment();
+    if(Array.isArray(cfg.groups)&&cfg.groups.length){
+      cfg.groups.forEach(function(g){var b=block(g.title,g.links); if(b) frag.appendChild(b);});
+    }else{
+      var b=block(null,cfg.links); if(b) frag.appendChild(b);
+    }
+    host.appendChild(frag);
   }
   function boot(){
-    loadStock();
     fetch("config.json",{cache:"no-store"})
       .then(function(r){if(!r.ok) throw 0; return r.json();})
       .then(render)

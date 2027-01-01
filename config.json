@@ -1,64 +1,97 @@
 {
-  "_readme": "ملف إعداد الصفحة. لتشغيل محل جديد: انسخ المجلد كله، وغيّر القيم هنا فقط. أي رابط فاضي (\"\") يختفي زراره تلقائياً. الأيقونات المتاحة: google, whatsapp, instapay, facebook, instagram, tiktok, maps, store, link.",
+  "_readme": "ملف إعداد الصفحة. لتشغيل محل جديد: انسخ المجلد كله، وغيّر القيم هنا فقط. أي رابط فاضي (\"\") يختفي زراره تلقائياً. الأيقونات المتاحة: google, whatsapp, messenger, facebook, instagram, tiktok, instapay, maps, group, store, link. لو فيه \"groups\" بتتقسم الصفحة أقسام بعناوين، ولو مفيش بتتعرض \"links\" كلها تحت بعض.",
   "shop": {
     "name": "Istore Vape",
-    "tagline": "متجر إلكتروني · الدفع عند الاستلام",
+    "tagline": "متجر فيب · فرعان في دمياط",
     "logo": "logo.jpg",
-    "phone": "01039139099",
-    "whatsapp": "201039139099"
+    "phone": "01008805654",
+    "whatsapp": "201008805654"
   },
   "note": [
     "هذه الصفحة تُحدَّث من المتجر",
     "الروابط تتغير هنا، والستاند يبقى كما هو."
   ],
-  "links": [
+  "groups": [
     {
-      "icon": "google",
-      "label": "قيّم تجربتك على جوجل",
-      "hint": "دقيقة واحدة، وتُحدث فرقاً",
-      "url": ""
+      "title": "تواصل",
+      "links": [
+        {
+          "icon": "whatsapp",
+          "label": "واتساب المحل",
+          "hint": "اطلب أو استفسر عن المتوفر",
+          "url": "https://wa.me/201008805654"
+        },
+        {
+          "icon": "messenger",
+          "label": "ماسنجر",
+          "hint": "رسائل الصفحة على فيسبوك",
+          "url": "https://m.me/damittavapestore"
+        },
+        {
+          "icon": "instagram",
+          "label": "تابعنا على إنستغرام",
+          "hint": "صور المنتجات الجديدة",
+          "url": "https://instagram.com/damitta_vape_store"
+        },
+        {
+          "icon": "facebook",
+          "label": "صفحتنا على فيسبوك",
+          "hint": "أحدث العروض والمنتجات",
+          "url": "https://facebook.com/damittavapestore"
+        },
+        {
+          "icon": "group",
+          "label": "جروب فيسبوك",
+          "hint": "عروض وأسعار أول بأول",
+          "url": "https://www.facebook.com/groups/327433877741162"
+        }
+      ]
     },
     {
-      "icon": "whatsapp",
-      "label": "تواصل على واتساب",
-      "hint": "اطلب أو استفسر عن المتوفر",
-      "url": "https://wa.me/201039139099"
+      "title": "الفرع الرئيسي — دمياط الجديدة",
+      "links": [
+        {
+          "icon": "maps",
+          "label": "موقع الفرع على الخريطة",
+          "hint": "الاتجاهات على خرائط جوجل",
+          "url": "https://maps.app.goo.gl/MNS7SJKKRGGZHXsNA"
+        },
+        {
+          "icon": "google",
+          "label": "قيّم الفرع على جوجل",
+          "hint": "دقيقة واحدة، وتفرق معنا",
+          "url": "https://search.google.com/local/writereview?placeid=ChIJ5dRvSePj-RQRa4-50OX_428"
+        }
+      ]
     },
     {
-      "icon": "instapay",
-      "label": "الدفع بإنستاباي",
-      "hint": "تحويل فوري من تطبيق البنك",
-      "url": ""
+      "title": "فرع دمياط القديمة",
+      "links": [
+        {
+          "icon": "maps",
+          "label": "موقع الفرع على الخريطة",
+          "hint": "الاتجاهات على خرائط جوجل",
+          "url": "https://maps.app.goo.gl/QsqzpHYmJygDGyGd6"
+        },
+        {
+          "icon": "google",
+          "label": "قيّم الفرع على جوجل",
+          "hint": "دقيقة واحدة، وتفرق معنا",
+          "url": "https://search.google.com/local/writereview?placeid=ChIJOzanrlvv-RQRIaAXQoi-9m0"
+        }
+      ]
     },
     {
-      "icon": "facebook",
-      "label": "صفحتنا على فيسبوك",
-      "hint": "أحدث العروض والمنتجات",
-      "url": ""
-    },
-    {
-      "icon": "instagram",
-      "label": "تابعنا على إنستغرام",
-      "hint": "صور المنتجات الجديدة",
-      "url": ""
-    },
-    {
-      "icon": "tiktok",
-      "label": "تابعنا على تيك توك",
-      "hint": "فيديوهات قصيرة عن المتجر",
-      "url": ""
-    },
-    {
-      "icon": "maps",
-      "label": "موقع المحل",
-      "hint": "الاتجاهات على خرائط جوجل",
-      "url": ""
-    },
-    {
-      "icon": "store",
-      "label": "المتجر الإلكتروني",
-      "hint": "اطلب من الموقع، والدفع عند الاستلام",
-      "url": "https://ranawy00000.github.io/istore-vape/"
+      "title": "المتجر",
+      "links": [
+        {
+          "icon": "store",
+          "label": "المتجر الإلكتروني",
+          "hint": "اطلب من الموقع، والدفع عند الاستلام",
+          "url": "https://ranawy00000.github.io/istore-vape/"
+        }
+      ]
     }
-  ]
+  ],
+  "links": []
 }
